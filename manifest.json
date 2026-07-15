@@ -1,0 +1,10 @@
+{
+    "id":  "learning-review-agent",
+    "name":  "Learning Review",
+    "version":  "0.1.0",
+    "minAppVersion":  "1.5.0",
+    "description":  "Local note review reminders with Hard/Easy scheduling and saved review notes.",
+    "author":  "Junhao",
+    "authorUrl":  "",
+    "isDesktopOnly":  false
+}
